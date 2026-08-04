@@ -27,7 +27,6 @@ HAVING -> Filtra grupos.
 -- ============================================================
 
 -- Mostrar las edades que tengan más de un usuario.
-
 SELECT age, COUNT(*) AS total_usuarios
 FROM users
 GROUP BY age
