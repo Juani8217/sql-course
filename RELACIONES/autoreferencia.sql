@@ -1,0 +1,6 @@
+-- ============================================================
+-- AUTOREFERENCIA
+-- ============================================================
+-- Una autoreferencia ocurre cuando una tabla se relaciona consigo misma mediante una FOREIGN KEY.
+-- Se utiliza cuando los registros de una misma tabla tienen una relación entre ellos.
+-- ============================================================
