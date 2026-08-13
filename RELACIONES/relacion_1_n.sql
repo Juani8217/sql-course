@@ -25,3 +25,28 @@ ALTER TABLE users
 ADD CONSTRAINT fk_companies
 FOREIGN KEY (companie_id)
 REFERENCES companies(companie_id);
+
+/* Almacenamiento de datos relacionados
+
+  INSERT INTO companies (companie_name) VALUES ('Coca Cola');
+    INSERT INTO companies (companie_name) VALUES ('Google');
+      INSERT INTO companies (companie_name) VALUES ('Nvidia');
+
+Relacionamos las tablas agregando companie_id a los usuarios de la tabla users
+  UPDATE users 
+  SET companie_id= 1
+  WHERE users_id = 1;
+  
+  UPDATE users 
+  SET companie_id= 2
+  WHERE users_id = 3;
+  
+  UPDATE users 
+  SET companie_id= 3
+  WHERE users_id = 2;
+  
+  UPDATE users 
+  SET companie_id= 1
+  WHERE users_id = 7;
+
+*/

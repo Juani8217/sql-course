@@ -17,3 +17,11 @@ CREATE TABLE dni (
  UNIQUE(dni_id),
  FOREIGN KEY(user_id) REFERENCES users(users_id)
 );
+
+/* Almacenamiento de datos relacionados
+
+ INSERT INTO dni (dni_number, user_dni) VALUES (46327776, 1);
+ INSERT INTO dni (dni_number, user_dni) VALUES (66553311, 2);
+ INSERT INTO dni (dni_number, user_dni) VALUES (88996622, 3);
+
+*/

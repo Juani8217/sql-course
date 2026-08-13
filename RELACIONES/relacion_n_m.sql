@@ -21,3 +21,28 @@ CREATE TABLE users_languages (
  FOREIGN KEY(language_id) REFERENCES languages(language_id),
  UNIQUE(user_id, language_id)
  );
+
+
+
+/* Almacenamiento de datos relacionados
+
+INSERT INTO languages (language_name) VALUES ('Python');
+INSERT INTO languages (language_name) VALUES ('Java');
+INSERT INTO languages (language_name) VALUES ('Swift');
+INSERT INTO languages (language_name) VALUES ('C++');
+INSERT INTO languages (language_name) VALUES ('Javascript');
+
+
+Relacionamos las tablas users y languages mediante la tabla intermedia users_languages
+
+INSERT INTO users_languages (language_id, user_id) VALUES (1, 1);
+INSERT INTO users_languages (language_id, user_id) VALUES (1, 3);
+INSERT INTO users_languages (language_id, user_id) VALUES (1, 5);
+INSERT INTO users_languages (language_id, user_id) VALUES (2, 5);
+INSERT INTO users_languages (language_id, user_id) VALUES (2, 3);
+INSERT INTO users_languages (language_id, user_id) VALUES (3, 5);
+INSERT INTO users_languages (language_id, user_id) VALUES (4, 3);
+INSERT INTO users_languages (language_id, user_id) VALUES (2, 6);
+INSERT INTO users_languages (language_id, user_id) VALUES (4, 9);
+
+*/
